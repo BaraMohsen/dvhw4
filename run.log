@@ -1,0 +1,99 @@
+Command: /home/st50/hw4/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  2 22:42 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'waves.fsdb'
+*Verdi* : Begin traversing the scope (top), layer (0).
+*Verdi* : End of traversing.
+[250] GEN [0]: addr=0xbdc6  data_in=0x6b
+[250] GEN [1]: addr=0xdd5c  data_in=0x9f
+[250] GEN [2]: addr=0xc56b  data_in=0xa9
+[250] GEN [3]: addr=0xbd3  data_in=0x3b
+[250] GEN [4]: addr=0x7fd  data_in=0x29
+[250] GEN [5]: addr=0x6f9f  data_in=0xfb
+[250] GEN [6]: addr=0x7ad4  data_in=0x5
+[250] GEN [7]: addr=0xd73b  data_in=0xea
+[250] GEN [8]: addr=0xf24a  data_in=0x58
+[250] GEN [9]: addr=0x58a7  data_in=0x9e
+[250] GEN [10]: addr=0x400  data_in=0xff
+[250] GEN [11]: addr=0x4550  data_in=0x5a
+[250] GEN [12]: addr=0x7e05  data_in=0x6e
+[250] GEN [13]: addr=0x2f73  data_in=0x14
+[250] GEN [14]: addr=0xbe07  data_in=0xca
+[250] GEN [15]: addr=0x5ac  data_in=0x1e
+[250] GEN [16]: addr=0x11f7  data_in=0x23
+[250] GEN [17]: addr=0xab9e  data_in=0x3a
+[250] GEN [18]: addr=0x4483  data_in=0xc6
+[250] GEN [19]: addr=0x2f72  data_in=0x68
+[550] WRITE: addr=0xbdc6  data_in=0x6b
+[850] WRITE: addr=0xdd5c  data_in=0x9f
+[1150] WRITE: addr=0xc56b  data_in=0xa9
+[1450] WRITE: addr=0xbd3  data_in=0x3b
+[1750] WRITE: addr=0x7fd  data_in=0x29
+[2050] WRITE: addr=0x6f9f  data_in=0xfb
+[2350] WRITE: addr=0x7ad4  data_in=0x5
+[2650] WRITE: addr=0xd73b  data_in=0xea
+[2950] WRITE: addr=0xf24a  data_in=0x58
+[3250] WRITE: addr=0x58a7  data_in=0x9e
+[3550] WRITE: addr=0x400  data_in=0xff
+[3850] WRITE: addr=0x4550  data_in=0x5a
+[4150] WRITE: addr=0x7e05  data_in=0x6e
+[4450] WRITE: addr=0x2f73  data_in=0x14
+[4750] WRITE: addr=0xbe07  data_in=0xca
+[5050] WRITE: addr=0x5ac  data_in=0x1e
+[5350] WRITE: addr=0x11f7  data_in=0x23
+[5650] WRITE: addr=0xab9e  data_in=0x3a
+[5950] WRITE: addr=0x4483  data_in=0xc6
+[6250] WRITE: addr=0x2f72  data_in=0x68
+[6550] data_out = 9'b101101011 (0x16b)
+[6850] data_out = 9'b10011111 (0x9f)
+[7150] data_out = 9'b10101001 (0xa9)
+[7450] data_out = 9'b100111011 (0x13b)
+[7750] data_out = 9'b100101001 (0x129)
+[8050] data_out = 9'b111111011 (0x1fb)
+[8350] data_out = 9'b101 (0x5)
+[8650] data_out = 9'b111101010 (0x1ea)
+[8950] data_out = 9'b101011000 (0x158)
+[9250] data_out = 9'b110011110 (0x19e)
+[9550] data_out = 9'b11111111 (0xff)
+[9850] data_out = 9'b1011010 (0x5a)
+[10150] data_out = 9'b101101110 (0x16e)
+[10450] data_out = 9'b10100 (0x14)
+[10750] data_out = 9'b11001010 (0xca)
+[11050] data_out = 9'b11110 (0x1e)
+[11350] data_out = 9'b100100011 (0x123)
+[11650] data_out = 9'b111010 (0x3a)
+[11950] data_out = 9'b11000110 (0xc6)
+[12250] data_out = 9'b101101000 (0x168)
+[12250] PASS: addr=0xbdc6  data_out=9'b101101011
+[12250] PASS: addr=0xdd5c  data_out=9'b10011111
+[12250] PASS: addr=0xc56b  data_out=9'b10101001
+[12250] PASS: addr=0xbd3  data_out=9'b100111011
+[12250] PASS: addr=0x7fd  data_out=9'b100101001
+[12250] PASS: addr=0x6f9f  data_out=9'b111111011
+[12250] PASS: addr=0x7ad4  data_out=9'b101
+[12250] PASS: addr=0xd73b  data_out=9'b111101010
+[12250] PASS: addr=0xf24a  data_out=9'b101011000
+[12250] PASS: addr=0x58a7  data_out=9'b110011110
+[12250] PASS: addr=0x400  data_out=9'b11111111
+[12250] PASS: addr=0x4550  data_out=9'b1011010
+[12250] PASS: addr=0x7e05  data_out=9'b101101110
+[12250] PASS: addr=0x2f73  data_out=9'b10100
+[12250] PASS: addr=0xbe07  data_out=9'b11001010
+[12250] PASS: addr=0x5ac  data_out=9'b11110
+[12250] PASS: addr=0x11f7  data_out=9'b100100011
+[12250] PASS: addr=0xab9e  data_out=9'b111010
+[12250] PASS: addr=0x4483  data_out=9'b11000110
+[12250] PASS: addr=0x2f72  data_out=9'b101101000
+[12250] ===== Total errors = 0 =====
+
+===== Simulation Complete =====
+$finish called from file "./verif/test.sv", line 85.
+$finish at simulation time                12450
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 12450
+CPU Time:      0.360 seconds;       Data structure size:   0.0Mb
+Sat May  2 22:42:46 2026
